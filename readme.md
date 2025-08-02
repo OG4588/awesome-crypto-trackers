@@ -62,7 +62,6 @@
 - [Livepeer](#livepeer)
 - [Loans](#loans)
 - [MakerDAO](#makerdao)
-- [MCDEX](#mcdex)
 - [Melon](#melon)
 - [mStable](#mstable)
 - [Nervos](#nervos)
@@ -245,7 +244,6 @@
 - http://www.predictions.exchange/compound/None
 - https://stat.farm
 - https://divided.house/#/Compound
-- https://www.theblockcrypto.com/data/open-finance/cryptocurrency-lending
 - https://papercliplabs.github.io/compound-info
 
 ## Connext
@@ -304,7 +302,6 @@
 - https://defipulse.com
 - https://revert.finance
 - https://dai-in-defi.com
-- https://defiscan.io
 - https://defi.ai
 - https://defimarketcap.io
 - https://defillama.com/home
@@ -368,7 +365,6 @@
 - https://explore.flashbots.net
 - https://dashboard.flashbots.net
 - https://flashbots-explorer.marto.lol
-- https://eigenphi.io
 
 ## Flashloans
 - https://tools.blocksec.com/flashloan/eth
